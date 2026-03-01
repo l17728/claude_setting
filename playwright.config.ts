@@ -19,9 +19,11 @@ export default defineConfig({
     },
   ],
   webServer: {
-    command: 'npm run tauri dev',
+    // Use vite dev server for frontend testing (without Tauri backend)
+    // E2E_TEST=true enables Tauri API mocking
+    command: 'cross-env E2E_TEST=true npm run dev',
     url: 'http://localhost:1420',
     reuseExistingServer: !process.env.CI,
-    timeout: 120 * 1000,
+    timeout: 30 * 1000,
   },
 })

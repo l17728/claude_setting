@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Claude Config Manager</title>
+    <!-- Load Tauri mock for E2E testing (when __TAURI__ is not available) -->
+    <script>
+      if (!window.__TAURI__) {
+        const script = document.createElement('script');
+        script.src = '/mock-tauri.js';
+        script.onload = () => console.log('[App] Using Tauri mock for E2E testing');
+        document.head.appendChild(script);
+      }
+    </script>
   </head>
   <body>
     <div id="app"></div>

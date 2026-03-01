@@ -2,7 +2,7 @@
 import { ref } from 'vue'
 import type { ConfigFile } from '../composables/useConfig'
 
-const props = defineProps<{
+defineProps<{
   configs: ConfigFile[]
   current: ConfigFile | null
   isLoading: boolean

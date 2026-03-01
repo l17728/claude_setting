@@ -3,4 +3,4 @@ dist
 dist-ssr
 *.local
 target
-.DS_Store
+.DS_Storetest-results/

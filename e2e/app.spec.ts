@@ -117,14 +117,14 @@ test.describe('Claude Config Manager', () => {
     // Click the reference button (📋)
     await page.click(`.file-item:has-text("${configName}.json") .btn-icon:first-of-type`)
 
-    // Reference panel should be visible
-    await expect(page.locator('.reference-panel')).toBeVisible()
+    // Reference panel should be visible (use aside selector to be specific)
+    await expect(page.locator('aside.reference-panel')).toBeVisible()
 
     // Close it
     await page.click('.btn-close')
 
     // Reference panel should be hidden
-    await expect(page.locator('.reference-panel')).not.toBeVisible()
+    await expect(page.locator('aside.reference-panel')).not.toBeVisible()
   })
 
   test('delete config with confirmation', async ({ page }) => {

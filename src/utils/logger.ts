@@ -31,13 +31,6 @@ const MIN_LOG_LEVEL: LogLevel =
  * Format a log entry for console output
  */
 function formatLogEntry(entry: LogEntry): string {
-  const levelColors = {
-    debug: '\x1b[36m', // cyan
-    info: '\x1b[32m',  // green
-    warn: '\x1b[33m',  // yellow
-    error: '\x1b[31m', // red
-  }
-  const reset = '\x1b[0m'
   const levelTag = `[${entry.level.toUpperCase().padEnd(5)}]`
   const timestamp = entry.timestamp
   const component = entry.component ? `[${entry.component}]` : ''
