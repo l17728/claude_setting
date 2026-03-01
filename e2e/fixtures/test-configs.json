@@ -1,0 +1,18 @@
+{
+  "test-config-1.json": {
+    "name": "Test Config 1",
+    "enabled": true,
+    "settings": {
+      "theme": "dark",
+      "fontSize": 14
+    }
+  },
+  "test-config-2.json": {
+    "name": "Test Config 2",
+    "enabled": false,
+    "settings": {
+      "theme": "light",
+      "fontSize": 16
+    }
+  }
+}
